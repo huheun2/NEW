@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import confetti from 'canvas-confetti';
-import { RotateCcw, ArrowRight, Home, Star, Award, BookOpen, ExternalLink, CheckCircle, RefreshCw, Fingerprint, BarChart2 } from 'lucide-react';
+import { RotateCcw, ArrowRight, Home, Star, Award, BookOpen, ExternalLink, CheckCircle, RefreshCw, Fingerprint, BarChart2, PenLine } from 'lucide-react';
 import { StageInfo, StageResult } from '../types';
 import { soundManager } from '../utils/audio';
 import { UserStats, GOOGLE_SHEET_URL } from '../utils/sheetSync';
@@ -114,6 +114,31 @@ export const ResultScreen: React.FC<ResultScreenProps> = ({
                 "{stage.categoryName} 마스터"
               </div>
             </div>
+          </div>
+        )}
+
+        {/* Final 8-Stage Completion CTA: Writing App Link */}
+        {!hasNextStage && result.isCleared && (
+          <div
+            id="writing-app-cta"
+            className="my-2 p-5 rounded-2xl bg-gradient-to-br from-indigo-600 via-violet-600 to-purple-600 text-white shadow-lg border-2 border-indigo-300 flex flex-col items-center justify-center text-center space-y-3"
+          >
+            <div className="text-2xl leading-none">🎓✨</div>
+            <p className="font-fun font-black text-lg sm:text-xl leading-snug tracking-tight text-white drop-shadow-xs">
+              Congratulations! Do you want to make a sentence now?
+            </p>
+            <a
+              id="writing-app-link"
+              href="https://writing-ten-swart.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => soundManager.playTap()}
+              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-fun font-black text-base shadow-md hover:shadow-lg active:scale-95 transition-all border-2 border-white/80"
+            >
+              <PenLine className="w-5 h-5" />
+              <span>Writing App 바로가기</span>
+              <ExternalLink className="w-4 h-4" />
+            </a>
           </div>
         )}
 
