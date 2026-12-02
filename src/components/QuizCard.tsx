@@ -260,7 +260,7 @@ export const QuizCard: React.FC<QuizCardProps> = ({
             type="button"
             onClick={handleListenSentence}
             className="shrink-0 p-2 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-700 border border-amber-200 active:scale-95 transition-all flex items-center gap-1 text-xs font-bold shadow-2xs"
-            title="문장 원어민 발음 듣기 (탭 빈도 반영)"
+            title="문장 소리 듣기 (탭 횟수에 포함돼요)"
           >
             <Volume2 className="w-4 h-4 text-amber-600" />
             <span className="hidden sm:inline">듣기</span>
@@ -517,7 +517,7 @@ export const QuizCard: React.FC<QuizCardProps> = ({
                     : 'border-dashed border-emerald-400 bg-emerald-50 text-emerald-600'
                 }`}
               >
-                <span className="text-[10px] font-medium leading-none opacity-80 mb-0.5">명사(목적어)</span>
+                <span className="text-[10px] font-medium leading-none opacity-80 mb-0.5">명사 (무엇을)</span>
                 <span>{selectedNoun || '? 명사 선택'}</span>
               </span>
 

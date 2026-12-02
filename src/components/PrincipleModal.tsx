@@ -68,7 +68,7 @@ export const PrincipleModal: React.FC<PrincipleModalProps> = ({
             <div className="p-3.5 bg-rose-50 border-2 border-rose-200 rounded-2xl flex items-start gap-3 animate-bounce-short">
               <Lightbulb className="w-5 h-5 text-rose-600 shrink-0 mt-0.5" />
               <div>
-                <p className="font-bold text-rose-900 text-xs mb-1">💡 이번 문제의 핵심 원리</p>
+                <p className="font-bold text-rose-900 text-xs mb-1">💡 쉽게 다시 보는 원리</p>
                 <p className="text-rose-800 text-sm leading-relaxed">{specificExplanation}</p>
               </div>
             </div>
@@ -86,7 +86,7 @@ export const PrincipleModal: React.FC<PrincipleModalProps> = ({
           <div className="space-y-2.5">
             <div className="flex items-center gap-1.5 text-xs font-bold text-slate-500 uppercase tracking-wider">
               <Bookmark className="w-3.5 h-3.5" />
-              <span>핵심 규칙 플래시카드</span>
+              <span>꼭 기억할 규칙 카드</span>
             </div>
             {principle.rules.map((rule, idx) => (
               <div

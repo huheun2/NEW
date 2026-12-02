@@ -229,7 +229,7 @@ export const StartScreen: React.FC<StartScreenProps> = ({
               }}
               className="px-3 py-1.5 rounded-xl bg-slate-200/80 hover:bg-slate-300 font-medium text-slate-700 transition-colors"
             >
-              🔓 모든 단계 해금하기
+              🔓 모든 단계 열기
             </button>
           )}
           {onResetProgress && (
